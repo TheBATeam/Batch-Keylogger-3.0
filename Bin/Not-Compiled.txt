@@ -9,4 +9,4 @@ we are avoiding compilation:
 4. When the Function/Plugin Uses multiple Dependencies, We Don't compile them.
 
 Lots of Love - TheBATeam.
-Follow us to Learn more and Grow With other worldwide fellow Brothers. - www.thebateam.org
+Follow us to Learn more and Grow With other worldwide fellow Brothers. - https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)

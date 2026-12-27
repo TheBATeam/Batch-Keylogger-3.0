@@ -1,4 +1,4 @@
-All the Programs From TheBATeam are distributed under the GPL v.3.0 for the public use.
+All the Programs From TheBATeam (Now Batch-Man) are distributed under the GPL v.3.0 for the public use.
 
 The Synopsis of license are: (https://gist.github.com/kn9ts/cbe95340d29fc1aaeaa5dd5c059d2e60)
 1. Anyone can copy, modify and distribute this software.
